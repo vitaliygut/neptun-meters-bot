@@ -95,7 +95,7 @@ SENSORS=counter7:Горячая вода:0.001:м³,counter8:Холодная в
 
 ## Передача показаний на mos.ru
 
-Работает через тот же API, что и сайт [ed.mos.ru](https://ed.mos.ru/lk/counters/). Клиент портала взят из проекта [kostinos/hass-mosru-water](https://github.com/kostinos/hass-mosru-water) (MIT): файл `mosru_api.py`, лицензия в `LICENSE-hass-mosru-water`. Подходит для квартир, подключённых к «Электронному дому» (Москва).
+Работает через тот же API, что и сайт [ed.mos.ru](https://ed.mos.ru/lk/counters/). Клиент портала взят из проекта [kostinos/hass-mosru-water](https://github.com/kostinos/hass-mosru-water) (MIT): файл `mosru_api.py`. Подходит для квартир, подключённых к «Электронному дому» (Москва).
 
 > Это неофициальный API: если портал его изменит, передача может перестать работать. Бот ничего не удаляет и не перезаписывает на портале: если за месяц показание уже внесено, он просто сообщит об этом.
 
